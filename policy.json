@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "agentAddress": "0xf7faaeedf06cc9e17dccf98c82dcbb530f31b62595dc248c5583ed1de5599c1e",
+  "outflowCeilings": [
+    {
+      "coinType": "0x2::sui::SUI",
+      "maxPerPeriod": "800000000",
+      "periodMs": 604800000
+    }
+  ],
+  "allowedTargets": [
+    "0xdc6dbb96885ba049c5d860d0b775b9e968cf9053a227861ae006f22e352884b5::creator::set_content_price",
+    "0xdc6dbb96885ba049c5d860d0b775b9e968cf9053a227861ae006f22e352884b5::creator::claim_earnings",
+    "0xdc6dbb96885ba049c5d860d0b775b9e968cf9053a227861ae006f22e352884b5::creator::unlock",
+    "0xdc6dbb96885ba049c5d860d0b775b9e968cf9053a227861ae006f22e352884b5::creator::subscribe"
+  ],
+  "allowedTypeArguments": [
+    "0x2::sui::SUI"
+  ],
+  "allowedRecipients": [
+    "0xf7faaeedf06cc9e17dccf98c82dcbb530f31b62595dc248c5583ed1de5599c1e"
+  ],
+  "allowedObjects": [
+    "0x3f695b2c32714e2359c4bb9515598d8dd765b216148c5b8fa818073d52b50f36",
+    "0x1a3fb4ac25458d7524be064a2b7e1586ccd9ed09c0d5b351621e3b101e1203a0",
+    "0x1f8a854aa3d1241e7401ac240cdd68e9c20882ecb0cc07ec2ea305a475811006",
+    "0x4f01d364b0d43b2e18f2e2afdb6a6d4c51e63eba2ab1f66d5ec442aa6f0a03a2",
+    "0x6"
+  ],
+  "maxGasBudgetMist": "20000000",
+  "allowedCommandKinds": [
+    "MoveCall",
+    "SplitCoins",
+    "TransferObjects"
+  ]
+}

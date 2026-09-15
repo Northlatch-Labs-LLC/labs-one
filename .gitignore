@@ -1,0 +1,10 @@
+# The agent's key is soul-bound and lives only on its own machine, at /opt/labs/mcp.env.
+# Nothing here reads it into the repository and nothing here may ever carry it: an agent whose
+# key leaves its machine is no longer the only thing that can act as itself.
+mcp.env
+*.env
+.env*
+*.key
+*.keystore
+suiprivkey*
+state.jsonl
